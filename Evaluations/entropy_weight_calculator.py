@@ -13,7 +13,7 @@ def entropy_weight_calculator(matrix, indicator_type):
     '''
     计算熵权分析法得到的权重矩阵以及各个样本的得分
 
-    :param matrix: 评价矩阵
+    :param matrix: 评价矩阵，每一行代表一个样本，每一列代表一个指标
     :param indicator_type: 指标类型,1表示正向指标,0表示负向指标
     :return: 权重矩阵，样本得分
     '''
